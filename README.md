@@ -1,6 +1,4 @@
-<div align="center">
-
-<img src="hhttps://img.alicdn.com/imgextra/i3/O1CN01w27PDh4amdE451aO_!!6000000003491-2-tps-2010-1074.png" alt="device.qian.com" />
+<img src="https://img.alicdn.com/imgextra/i3/O1CN01w27PDh4amdE451aO_!!6000000003491-2-tps-2010-1074.png" alt="device.qian.com" />
 
 # 千问 AI 硬件开放平台 CLI (`qianwen-device-cli`)
 
