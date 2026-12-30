@@ -1,0 +1,48 @@
+name: Publish CLI to npm
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: '正式发布到 npm；不勾选则只检查和打包'
+        type: boolean
+        default: false
+
+concurrency:
+  group: publish-qianwen-device-cli
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'alibaba/ai-wearables' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    environment: npm-publish
+    permissions:
+      contents: write
+      id-token: write
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
+
+      - run: npm ci
+      - run: npm run typecheck:cli
+      - run: npm run test:cli
+
+      - name: Check release branch
+        run: node packages/cli/scripts/assert-on-main.mjs
+
+      - name: Verify package without publishing
+        if: inputs.publish == false
+        run: npm pack --workspace packages/cli
+
+      - name: Publish to npm
+        if: inputs.publish == true
+        run: npm publish --workspace packages/cli

@@ -1,0 +1,11 @@
+{
+  "carModel": "Tesla Model Y",
+  "isConnected": true,
+  "cabinTemp": 25,
+  "acOn": true,
+  "seatHeat": 1,
+  "trunkOpen": true,
+  "trunkGifUrl": "https://img.alicdn.com/imgextra/i2/O1CN01SHLyDKICsDD0Merc_!!6000000006842-1-tps-180-120.gif",
+  "batteryPct": 78,
+  "rangeKm": 420
+}

@@ -1,0 +1,28 @@
+{
+  "channel": "published",
+  "version": "0.2.11",
+  "variant": "open",
+  "preset": "open",
+  "apps": [
+    "bluetooth",
+    "camera",
+    "chat",
+    "chat_bar",
+    "home",
+    "message",
+    "open_camera",
+    "power",
+    "status_bar",
+    "template"
+  ],
+  "builtAt": "2026-10-10T03:30:58Z",
+  "buildType": "Release",
+  "essentialLogOnly": true,
+  "greenOnly": true,
+  "wasmSha256": "6b48dec853f0",
+  "git": {
+    "commit": "68a7cea",
+    "branch": "master",
+    "dirty": false
+  }
+}

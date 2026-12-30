@@ -1,0 +1,56 @@
+<view width="100%" height="100%" flex-flow="column" padding-top="6" padding-left="16" padding-right="16">
+  <page-meta theme="no-status-bar" app-task-name="{{ctx:appId}}"/>
+  <key-event
+    on-key-enter="dataSource://toggle?trunkOpen"
+    on-key-back="waft://app/exit-page?appid={{ctx:appId}}"/>
+
+  <view width="100%" height="26" flex-flow="row" flex-align="space-between" flex-cross="center" padding-bottom="4">
+    <label text="{{carModel}} · {{isConnected ? '车机在线' : '车机离线'}}" color="#00FF00" opa="{{isConnected ? 230 : 120}}" font-size="14" font-weight="bold" height="18"/>
+    <label text="续航 {{rangeKm}} km · {{batteryPct}}%" color="#00FF00" opa="190" font-size="14" height="18"/>
+  </view>
+  <view width="100%" height="1" bg-color="#00FF00" bg-opa="56"/>
+
+  <view width="100%" height="176" flex-flow="row" flex-align="space-between" flex-cross="center" padding-top="8">
+    <view width="358" height="170" flex-flow="column" flex-align="space-between" padding-top="8" padding-bottom="8">
+      <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+        <label text="打开后备箱" color="#00FF00" opa="160" font-size="14" height="18"/>
+        <label text="车内 {{cabinTemp}}℃" color="#00FF00" opa="160" font-size="14" height="18"/>
+      </view>
+      <view width="100%" flex-flow="row" flex-cross="center" column-gap="10">
+        <gif src="{{trunkGifUrl}}" width="180" height="120" image-fit="stretch" repeat-count="1" opa="{{trunkOpen ? 255 : 0}}"/>
+        <view width="164" flex-flow="column" row-gap="6">
+          <label text="{{trunkOpen ? '后备箱已开启' : '后备箱已关闭'}}" color="#00FF00" font-size="20" width="164" height="26"/>
+          <label text="{{trunkOpen ? '电动尾门已升起' : '电动尾门已合拢'}}" color="#00FF00" opa="170" font-size="14" width="164" height="22"/>
+        </view>
+      </view>
+    </view>
+
+    <view width="1" height="156" bg-color="#00FF00" bg-opa="64"/>
+
+    <view width="220" height="156" flex-flow="column" flex-align="space-between">
+      <view width="100%" height="42" flex-flow="row" flex-align="space-between" flex-cross="center">
+        <view width="fit-content" flex-flow="row" flex-cross="center" column-gap="10">
+          <view width="8" height="8" bg-color="#00FF00" bg-opa="{{acOn ? 255 : 0}}" border-width="1" border-color="#00FF00" border-opa="{{acOn ? 255 : 110}}" radius="4"/>
+          <label text="空调" color="#00FF00" opa="200" font-size="16" height="22"/>
+        </view>
+        <label text="{{acOn ? '已开启' : '已关闭'}}" color="#00FF00" opa="{{acOn ? 255 : 110}}" font-size="16" font-weight="bold" height="22"/>
+      </view>
+      <view width="100%" height="42" flex-flow="row" flex-align="space-between" flex-cross="center">
+        <view width="fit-content" flex-flow="row" flex-cross="center" column-gap="10">
+          <view width="8" height="8" bg-color="#00FF00" bg-opa="{{seatHeat > 0 ? 255 : 0}}" border-width="1" border-color="#00FF00" border-opa="{{seatHeat > 0 ? 255 : 110}}" radius="4"/>
+          <label text="座椅加热" color="#00FF00" opa="200" font-size="16" height="22"/>
+        </view>
+        <label text="{{seatHeat > 0 ? '已开启' : '已关闭'}}" color="#00FF00" opa="{{seatHeat > 0 ? 255 : 110}}" font-size="16" font-weight="bold" height="22"/>
+      </view>
+      <view width="100%" height="42" flex-flow="row" flex-align="space-between" flex-cross="center">
+        <view width="fit-content" flex-flow="row" flex-cross="center" column-gap="10">
+          <view width="8" height="8" bg-color="#00FF00" bg-opa="{{trunkOpen ? 255 : 0}}" border-width="1" border-color="#00FF00" border-opa="{{trunkOpen ? 255 : 110}}" radius="4"/>
+          <label text="后备箱" color="#00FF00" opa="200" font-size="16" height="22"/>
+        </view>
+        <label text="{{trunkOpen ? '已开启' : '已关闭'}}" color="#00FF00" opa="{{trunkOpen ? 255 : 110}}" font-size="16" font-weight="bold" height="22"/>
+      </view>
+    </view>
+  </view>
+
+  <prompt-config icon="res://prompt/slide" text="单击切换后备箱 · 双击退出" persistent="true"/>
+</view>

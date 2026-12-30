@@ -1,0 +1,241 @@
+<view width="100%" height="100%" flex-flow="column" padding-top="4" padding-left="16" padding-right="16">
+  <page-meta theme="no-status-bar" app-task-name="{{ctx:appId}}"/>
+  <key-event on-key-prev="emit://event/prev?target={{currentIndex - 1}}" on-key-next="emit://event/next?target={{currentIndex + 1}}" on-key-back="waft://app/exit-page?appid={{ctx:appId}}"/>
+  <event match="event://prev" action="dataSource://update?currentIndex={{e:target &lt; 0 ? 0 : e:target}}"/>
+  <event match="event://next" action="dataSource://update?currentIndex={{e:target &gt; 7 ? 7 : e:target}}"/>
+  <view width="100%" height="26" flex-flow="row" flex-align="space-between" flex-cross="center" column-gap="10">
+      <label text="[ {{title}} ]" color="#00FF00" font-size="16" font-weight="bold" height="22"/>
+      <view flex-flow="row" flex-cross="center" column-gap="4">
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 0 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 0 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 1 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 1 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 2 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 2 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 3 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 3 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 4 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 4 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 5 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 5 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 6 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 6 ? 255 : 64}}" radius="2"/>
+        <view width="48" height="5" bg-color="#00FF00" bg-opa="{{currentIndex >= 7 ? 255 : 40}}" border-width="1" border-color="#00FF00" border-opa="{{currentIndex >= 7 ? 255 : 64}}" radius="2"/>
+      </view>
+      <view padding-left="8" padding-right="8" padding-top="1" padding-bottom="1" bg-color="#00FF00" bg-opa="40" border-width="1" border-color="#00FF00" border-opa="128" radius="4">
+        <label text="0{{currentIndex + 1}} / 08" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+      </view>
+    </view>
+    <view width="100%" height="216" flex-flow="column">
+      <view floating="true" top="0" left="{{currentIndex == 0 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/01-tuotian-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 0 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第一式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="建议 6 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="两手托天理三焦" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="双手交叉于腹前；翻掌向上托举，两臂伸直，抬头看手背。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：上托吸气 · 下落呼气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 1 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/02-kaigong-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 1 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第二式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="左右各 3 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="左右开弓似射雕" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="马步下蹲；一手向侧推出，另一手屈肘如拉弓，目视推出手。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：开弓吸气 · 收势呼气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 2 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/03-danju-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 2 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第三式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="左右各 3 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="调理脾胃须单举" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="一手上举，另一手下按；两臂上下对拉，还原后换手。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：上举吸气 · 回落呼气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 3 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/04-houqiao-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 3 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第四式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="左右各 3 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="五劳七伤往后瞧" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="头颈缓缓向后转，目视后方；肩胯保持正对前方。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：转头吸气 · 还原呼气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 4 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/05-yaotou-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 4 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第五式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="左右各 3 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="摇头摆尾去心火" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="马步下蹲，双手扶膝；头与臀部反向摆动，回正后换向。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：摆动呼气 · 回正吸气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 5 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/06-panzu-line-v2.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 5 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第六式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="建议 6 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="两手攀足固肾腰" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="上体前俯，双手沿腿侧下探；缓慢起身，避免弓背猛压。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：前俯呼气 · 起身吸气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 6 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/07-zanquan-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 6 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第七式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="左右各 3 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="攒拳怒目增气力" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="马步冲拳，拳心向下；旋腕收拳回腰侧，再换另一手。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：冲拳呼气 · 收拳吸气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+      <view floating="true" top="0" left="{{currentIndex == 7 ? 0 : 2000}}" width="608" height="186" flex-flow="row" padding-top="4" column-gap="12">
+        <view width="220" height="180" flex-flow="column" flex-align="center" flex-cross="center" bg-color="#00FF00" bg-opa="10" border-width="1" border-color="#00FF00" border-opa="108" radius="8">
+          <view floating="true" left="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" top="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" left="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="10" height="2" bg-color="#00FF00" bg-opa="255"/>
+          <view floating="true" right="0" bottom="0" width="2" height="10" bg-color="#00FF00" bg-opa="255"/>
+          <gif src="https://wearables-community.oss-cn-zhangjiakou.aliyuncs.com/pre2/11111/gif/08-dianzu-line.gif" width="166" height="166" image-fit="stretch" repeat-count="{{autoSwitch &amp;&amp; currentIndex == 7 ? 1 : 0}}" on-completed="emit://event/next?target={{currentIndex + 1}}"/>
+        </view>
+        <view width="376" height="180" flex-flow="column" flex-align="space-between" padding-top="6" padding-bottom="6" padding-left="14" padding-right="14" bg-grad="#00FF00 5 0, #00FF00 30 255" bg-grad-dir="hor" border-width="1" border-color="#00FF00" border-opa="90" radius="8">
+          <view width="100%" flex-flow="row" flex-align="space-between" flex-cross="center">
+            <view padding-left="8" padding-right="8" padding-top="2" padding-bottom="2" bg-color="#00FF00" bg-opa="56" border-width="1" border-color="#00FF00" border-opa="165" radius="4">
+              <label text="第八式" color="#00FF00" font-size="14" font-weight="bold" height="18"/>
+            </view>
+            <label text="建议 7 次" color="#00FF00" opa="216" font-size="14" font-weight="bold" height="18"/>
+          </view>
+          <label text="背后七颠百病消" color="#00FF00" font-size="24" font-weight="bold" width="348" height="30" long-mode="dot"/>
+          <line width="100%" line-width="1" line-color="#00FF00" line-opa="82" line-dash-width="4" line-dash-gap="4"/>
+          <label text="并步站立，提踵上顶；停一拍后轻落脚跟。" color="#00FF00" opa="230" font-size="14" width="348" height="38" long-mode="wrap"/>
+          <view width="100%" padding-left="10" padding-right="10" padding-top="3" padding-bottom="3" bg-color="#00FF00" bg-opa="36" border-width="1" border-color="#00FF00" border-opa="96" radius="6">
+            <label text="呼吸：提踵吸气 · 落踵呼气" color="#00FF00" font-size="14" font-weight="bold" width="328" height="18" long-mode="dot"/>
+          </view>
+        </view>
+      </view>
+    </view>
+  <prompt-config icon="res://prompt/slide" text="前后滑动切换招式 · 双击退出" persistent="true"/>
+</view>

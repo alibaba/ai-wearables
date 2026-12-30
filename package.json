@@ -1,0 +1,28 @@
+{
+  "name": "qianwen-device-cli-workspace",
+  "description": "千问 AI 硬件开放平台开发者 CLI 与 SKILL 工作区",
+  "private": true,
+  "license": "Apache-2.0",
+  "author": "device.qianwen.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alibaba/ai-wearables.git"
+  },
+  "homepage": "https://github.com/alibaba/ai-wearables",
+  "bugs": {
+    "url": "https://github.com/alibaba/ai-wearables/issues"
+  },
+  "workspaces": [
+    "packages/cli"
+  ],
+  "scripts": {
+    "build:cli:pre": "npm run build:pre --workspace packages/cli",
+    "build:cli:prod": "npm run build:prod --workspace packages/cli",
+    "typecheck:cli": "npm run typecheck --workspace packages/cli",
+    "test:cli": "npm test --workspace packages/cli",
+    "test:cli:e2e": "npm run test:e2e --workspace packages/cli"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

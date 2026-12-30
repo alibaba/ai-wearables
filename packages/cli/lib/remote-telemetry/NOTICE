@@ -1,0 +1,3 @@
+Vendored from modelstudioai/cli (bailian-cli), packages/core/lib/remote-telemetry, Apache-2.0.
+Source: https://github.com/modelstudioai/cli/tree/main/packages/core/lib/remote-telemetry
+Files tracker.cjs / event-plugin.cjs are unmodified webpack CJS bundles; runtime requires undici (^6.27.0).

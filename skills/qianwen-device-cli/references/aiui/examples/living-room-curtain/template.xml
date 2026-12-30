@@ -1,0 +1,57 @@
+<view width="100%" height="100%">
+<page-meta theme="no-status-bar"/>
+<tick var="opening" duration="7"/>
+<label floating="true" left="20" top="13" width="610" height="34" text="客厅  /  智能窗帘" font-size="20" color="#00FF00" opa="255"/>
+<view floating="true" left="20" top="44" width="600" height="1" bg-color="#006000"/>
+<view floating="true" left="20" top="57" width="360" height="2" bg-color="#008800" bg-opa="255" radius="0" ></view>
+<view floating="true" left="185" top="77" width="38" height="38" bg-color="#00ff00" bg-opa="255" radius="20" ></view>
+<view floating="true" left="194" top="72" width="38" height="38" bg-color="#000000" bg-opa="255" radius="20" ></view>
+<view floating="true" left="61" top="179" width="2" height="3" bg-color="#005f00" bg-opa="255" radius="0" ></view>
+<view floating="true" left="165" top="188" width="2" height="3" bg-color="#005f00" bg-opa="255" radius="0" ></view>
+<view floating="true" left="270" top="183" width="2" height="3" bg-color="#005f00" bg-opa="255" radius="0" ></view>
+<view floating="true" left="22" top="198" width="8" height="15" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="31" top="199" width="21" height="14" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="81" top="189" width="16" height="24" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="97" top="186" width="17" height="27" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="115" top="191" width="19" height="22" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="145" top="165" width="15" height="48" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="161" top="184" width="14" height="29" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="176" top="184" width="14" height="29" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="190" top="187" width="17" height="26" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="217" top="192" width="12" height="21" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="230" top="165" width="13" height="48" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="232" top="205" width="2" height="3" bg-color="#00a100" bg-opa="255" radius="0" ></view>
+<view floating="true" left="256" top="173" width="16" height="40" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="265" top="206" width="2" height="3" bg-color="#00a100" bg-opa="255" radius="0" ></view>
+<view floating="true" left="295" top="179" width="2" height="3" bg-color="#00a100" bg-opa="255" radius="0" ></view>
+<view floating="true" left="327" top="192" width="22" height="21" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="328" top="197" width="2" height="3" bg-color="#00a100" bg-opa="255" radius="0" ></view>
+<view floating="true" left="371" top="196" width="8" height="17" bg-color="#004200" bg-opa="255" radius="0" ></view>
+<view floating="true" left="20" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,0,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="38" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-17,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="56" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-34,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="74" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-50,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="92" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-67,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="110" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-84,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="128" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-101,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="146" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-118,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="164" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-134,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="182" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,-151,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="200" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,151,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="218" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,134,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="236" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,118,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="254" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,101,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="272" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,84,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="290" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,67,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="308" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,50,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="326" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,34,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="344" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,17,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<view floating="true" left="362" top="60" width="18" height="159" bg-color="#002000" bg-opa="255" radius="0" animate-translate-x="0,0,6500,1,ease-in-out"><view floating="true" left="3" top="0" width="1" height="149" bg-color="#00b000" bg-opa="255" radius="0" ></view></view>
+<label floating="true" left="402" top="63" width="228" height="34" text="设备状态" font-size="14" color="#00FF00" opa="155"/>
+<view floating="true" left="402" top="91" width="224" height="34"><label floating="true" left="0" top="0" width="224" height="34" text="窗帘正在开启中" color="#00FF00" font-size="24"/><view floating="true" left="0" top="0" width="224" height="34" bg-color="#000000" bg-opa="255" animate-translate-x="2800,0,6500,1,linear"><label floating="true" left="0" top="0" width="224" height="34" text="窗帘已完全开启" color="#00FF00" font-size="24"/></view></view>
+<view floating="true" left="402" top="135" width="214" height="1" bg-color="#006000"/>
+<label floating="true" left="402" top="150" width="228" height="34" text="室内温度" font-size="14" color="#00FF00" opa="160"/>
+<label floating="true" left="516" top="150" width="114" height="34" text="室外天气" font-size="14" color="#00FF00" opa="160"/>
+<label floating="true" left="402" top="179" width="228" height="34" text="{{temperature}}℃" font-size="24" color="#00FF00" opa="255"/>
+<label floating="true" left="516" top="179" width="114" height="34" text="{{weather}}" font-size="22" color="#00FF00" opa="255"/>
+</view>
